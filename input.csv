@@ -1,0 +1,9 @@
+user_id,action,duration
+1,login,12
+2,logout,3
+1,login,7
+3,download,20
+2,login,5
+4,upload,15
+3,login,8
+1,logout,2
